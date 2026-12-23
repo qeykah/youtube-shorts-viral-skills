@@ -1,0 +1,33 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Rahasia dan konfigurasi pribadi
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+token*.json
+secrets/
+
+# Hasil produksi video besar
+*.mp4
+*.mov
+*.mkv
+*.wav
+hasil/
+render/
+cache/
+
+# Arsip
+*.zip
+*.rar
+*.7z
