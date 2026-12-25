@@ -88,3 +88,11 @@ Kata viral di judul repo ini adalah tujuan kerja, bukan janji hasil. Tidak ada f
 ## Lisensi pemakaian isi repo
 
 Template dan contoh naskah boleh disalin dan diubah untuk kanal kamu. Tetap periksa hak cipta bahan tambahan yang kamu masukkan sendiri, misalnya musik, foto, cuplikan, dan font.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk hook visual 3 detik pertama dan retensi gerak vertikal.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.

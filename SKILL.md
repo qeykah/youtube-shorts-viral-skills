@@ -113,3 +113,13 @@ Setiap permintaan pembuatan Shorts dijawab dengan urutan ini:
 - Publikasi: unggah, jadwal tayang otomatis, dan perubahan judul sesudah tayang wajib disetujui pemilik.
 - Akun: jangan meminta kata sandi. Pemilik yang masuk ke akunnya sendiri; agent cukup menerima angka analitik yang dibagikan pemilik.
 - Bila persetujuan belum ada, berhenti di draf dan nyatakan dengan jelas apa yang menunggu persetujuan.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah hook visual 3 detik pertama dan retensi gerak vertikal.
+Urutan pilihan awalnya adalah anime.js lalu PixiJS lalu D3.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Gerak cepat tidak boleh menjadi clickbait menyesatkan. Teks hook wajib terbaca di HP dan tidak tertutup tombol Shorts.
